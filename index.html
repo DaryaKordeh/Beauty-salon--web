@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Beauty — Glow Like Never Before</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+
+    :root{
+      --bg: rgb(253, 178, 209);
+      --soft-pink:#f6dfe2;
+      --mid-pink:#ffe0e3;
+      --rose:#bd505b;
+      --deep:#853543;
+      --muted:#ffffff;
+      --accent:#ff919e;
+      --container:1180px;
+      --card-shadow:0 12px 30px rgba(139,59,72,0.08);
+    }
+
+    *{box-sizing:border-box}
+
+    html,body{height:100%}
+
+    body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial;color:#140c0e;background:var(--bg);-webkit-font-smoothing:antialiased}
+
+    a{text-decoration:none;color:inherit}
+
+    .wrap{max-width:var(--container);margin:0 auto;padding:22px}
+
+
+    /* HEADER */
+    header.site{background:#fff;padding:10px 0;box-shadow:0 2px 8px rgba(0,0,0,0.03);position:sticky;top:0;z-index:40}
+
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:18px}
+    
+    .brand{font-family:'Playfair Display',serif;font-size:22px;letter-spacing:2px;color:var(--deep);font-weight:700}
+
+    nav ul{display:flex;gap:18px;align-items:center;margin:0;padding:0;list-style:none}
+
+    nav a{font-size:14px;color:#6b4a52;padding:8px 10px;border-radius:8px}
+
+    nav a:hover{background:var(--muted)}
+
+    .actions{display:flex;gap:12px;align-items:center}
+
+    .icon-btn{padding:8px 12px;border-radius:999px;border:1px solid rgba(139,59,72,0.06);background:#fff;display:inline-flex;align-items:center;gap:8px}
+
+    .btn-primary{background:var(--rose);color:#fff;padding:10px 16px;border-radius:999px;font-weight:600;border:none}
+    
+    .btn-primary:hover{transform:translateY(-3px);box-shadow:var(--card-shadow)}
+
+
+    /* HERO */
+    .hero{margin:22px 0;border-radius:18px;overflow:hidden;background:linear-gradient(180deg,var(--muted),#fff);display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:20px;padding:36px}
+    .hero-left{padding:24px}
+    .eyebrow{font-size:13px;color:#b77f86;text-transform:uppercase;letter-spacing:1px}
+    .hero-title{font-family:'Playfair Display',serif;font-size:44px;margin:12px 0;color:#3d1f23}
+    .hero-sub{color:#6b4a52;margin-bottom:18px;max-width:520px}
+    .hero-cta{display:flex;gap:12px;align-items:center}
+    .hero .img-wrap{display:flex;justify-content:center}
+    .hero img{max-width:100%;height:auto;border-radius:10px;box-shadow:var(--card-shadow)}
+
+    /* Featured products strip */
+    .featured{background:#fff;padding:18px 20px;border-radius:14px;box-shadow:0 6px 20px rgba(139,59,72,0.03);display:flex;gap:18px;align-items:center;overflow:auto}
+    .product-item{min-width:140px;text-align:center;padding:12px;border-radius:10px}
+    .product-item img{width:100%;height:90px;object-fit:contain;border-radius:8px}
+    .product-item h4{margin:10px 0 4px;font-size:13px}
+    .product-item p{margin:0;font-size:12px;color:#9b6b73}
+
+    /* Promo banner */
+    .promo{display:flex;gap:22px;align-items:center;margin:30px 0;padding:28px;border-radius:14px;background:linear-gradient(90deg,var(--soft-pink),#fff);box-shadow:var(--card-shadow)}
+    .promo .left{flex:1}
+    .promo h3{font-family:'Playfair Display',serif;font-size:26px;margin:0 0 8px}
+    .promo p{margin:0 0 12px;color:#6b4a52}
+    .promo .shop-btn{background:var(--deep);color:#fff;padding:10px 18px;border-radius:999px}
+    .promo .product-stack{display:flex;gap:10px;align-items:center}
+    .promo img{max-width:120px;border-radius:10px}
+
+    /* Cards row */
+    .cards-row{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:28px 0}
+    .info-card{background:#fff;border-radius:12px;padding:18px;text-align:center;box-shadow:0 10px 30px rgba(139,59,72,0.04)}
+    .info-card img{width:100%;height:150px;object-fit:cover;border-radius:8px}
+    .info-card h4{margin:12px 0 6px}
+    .info-card p{margin:0;color:#8d5b63;font-size:14px}
+
+    /* Footer */
+    footer.site{margin-top:40px;background:linear-gradient(180deg,hsl(345, 100%, 79%),var(--muted));padding:28px;border-radius:12px}
+    .footer-top{display:flex;justify-content:space-between;gap:20px;align-items:flex-start}
+    .newsletter{flex:1}
+    .newsletter input{padding:12px 14px;border-radius:8px;border:1px solid rgba(218, 36, 66, 0.5);width:320px;max-width:100%}
+    .socials{display:flex;gap:12px;align-items:center}
+    .socials a{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:#ff9191;border:1px solid rgba(139,59,72,0.06)}
+    .socials a:hover{transform:translateY(-4px);box-shadow:var(--card-shadow)}
+    .footer-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:18px;gap:12px}
+    .small{font-size:13px;color:#9b6b73}
+
+    /* Hover states for product items */
+    .product-item:hover{transform:translateY(-6px);transition:transform .25s ease}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr;text-align:center;padding:22px}
+      .hero-left{order:2}
+      .hero .img-wrap{order:1}
+      .featured{overflow-x:auto}
+      .cards-row{grid-template-columns:repeat(2,1fr)}
+      .footer-top{flex-direction:column;align-items:center}
+    }
+    @media (max-width:560px){
+      .wrap{padding:12px}
+      .hero-title{font-size:30px}
+      .featured{gap:12px}
+      .cards-row{grid-template-columns:1fr}
+      nav ul{display:none}
+      .actions .icon-btn:nth-child(1){display:none}
+    }
+  </style>
+</head>
+<body>
+  <header class="site">
+    <div class="wrap nav">
+      <div class="brand">BEAUTY.BY.DARYA</div>
+      <nav>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#featured">Featured</a></li>
+          <li><a href="#sale">Sale</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </nav>
+      <div class="actions">
+        <a class="icon-btn" href="#">Login</a>
+        <a class="btn-primary" href="#">Shop Now</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-label="Hero">
+      <div class="hero-left">
+        <div class="eyebrow">Glow like</div>
+        <h1 class="hero-title">Glow like never before!</h1>
+        <p class="hero-sub">Premium luxurious skincare collection curated to brighten, hydrate and restore — discover our limited edition range.</p>
+        <div class="hero-cta">
+          <a class="btn-primary" href="#sale">Shop Gift</a>
+          <a class="icon-btn" href="#featured">Explore</a>
+        </div>
+      </div>
+      <div class="img-wrap">
+        <img src="/mnt/data/IMG_4628.jpeg" alt="hero products">
+      </div>
+    </section>
+
+    <section id="featured" style="margin-top:10px">
+      <div class="featured" aria-label="Featured Products">
+        <!-- Reuse hero image as placeholder; replace with real product thumbnails if available -->
+        <div class="product-item">
+          <img src="/mnt/data/IMG_4628.jpeg" alt="product 1">
+          <h4>LANE VENUS</h4>
+          <p>$39.00</p>
+        </div>
+        <div class="product-item">
+          <img src="/mnt/data/IMG_4628.jpeg" alt="product 2">
+          <h4>FORMENION</h4>
+          <p>$29.00</p>
+        </div>
+        <div class="product-item">
+          <img src="/mnt/data/IMG_4628.jpeg" alt="product 3">
+          <h4>SHINE N HUES</h4>
+          <p>$19.00</p>
+        </div>
+        <div class="product-item">
+          <img src="/mnt/data/IMG_4628.jpeg" alt="product 4">
+          <h4>PEARL MIST</h4>
+          <p>$49.00</p>
+        </div>
+        <div class="product-item">
+          <img src="/mnt/data/IMG_4628.jpeg" alt="product 5">
+          <h4>SKIN ROSÉ</h4>
+          <p>$34.00</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="sale" class="promo">
+      <div class="left">
+        <h3>Spring Beauty Sale</h3>
+        <p>Up to 40% Off — Selected bestsellers for a limited time.</p>
+        <div style="display:flex;gap:12px;margin-top:12px;align-items:center"><a class="shop-btn" href="#" style="background:var(--rose);color:#fff;padding:10px 16px;border-radius:999px;text-decoration:none">Shop Now</a><a href="#" style="padding:10px 14px;border-radius:999px;background:#fff;border:1px solid rgba(139,59,72,0.06)">Learn More</a></div>
+      </div>
+      <div class="product-stack">
+        <img src="/mnt/data/IMG_4628.jpeg" alt="pack 1">
+        <img src="/mnt/data/IMG_4628.jpeg" alt="pack 2">
+        <img src="/mnt/data/IMG_4628.jpeg" alt="pack 3">
+      </div>
+    </section>
+
+    <section class="cards-row" aria-label="Info cards">
+      <article class="info-card">
+        <img src="/mnt/data/IMG_4628.jpeg" alt="mask">
+        <h4>Beauty Treatments</h4>
+        <p>Expert tips and formulations for a radiant complexion.</p>
+      </article>
+      <article class="info-card">
+        <img src="/mnt/data/IMG_4628.jpeg" alt="rose">
+        <h4>Natural Ingredients</h4>
+        <p>Carefully selected botanicals for gentle care.</p>
+      </article>
+      <article class="info-card">
+        <img src="/mnt/data/IMG_4628.jpeg" alt="model">
+        <h4>Trusted by Experts</h4>
+        <p>Clinically-inspired routines for visible results.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site wrap" role="contentinfo">
+    <div class="footer-top">
+      <div class="newsletter">
+        <h4>Join our newsletter</h4>
+        <p class="small">Sign up for early access to new drops and exclusive offers.</p>
+        <div style="margin-top:10px;display:flex;gap:8px;align-items:center">
+          <input type="email" placeholder="Enter your email" />
+          <button class="btn-primary">Subscribe</button>
+        </div>
+      </div>
+      <div style="width:280px;text-align:right">
+        <h4>Contact</h4>
+        <p class="small">support@beautyshop.com<br/>+1 (555) 123-4567</p>
+        <div style="margin-top:12px" class="socials">
+          <a href="#" aria-label="facebook">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 12.07C22 6.49 17.52 2 11.94 2S2 6.49 2 12.07c0 4.9 3.52 8.97 8.12 9.79v-6.92H7.9v-2.87h2.22V9.41c0-2.2 1.31-3.42 3.32-3.42.96 0 1.97.17 1.97.17v2.17h-1.11c-1.09 0-1.43.68-1.43 1.38v1.67h2.43l-.39 2.87h-2.04V21.86C18.48 20.99 22 16.98 22 12.07z" fill="#6b4a52"/></svg>
+          </a>
+          <a href="#" aria-label="instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 2h10a5 5 0 015 5v10a5 5 0 01-5 5H7a5 5 0 01-5-5V7a5 5 0 015-5zm5 6.5A4.5 4.5 0 1016.5 13 4.5 4.5 0 0012 8.5zM18.5 6a1.1 1.1 0 11-1.1-1.1A1.1 1.1 0 0118.5 6z" fill="#6b4a52"/></svg>
+          </a>
+          <a href="#" aria-label="twitter">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 5.92c-.63.28-1.3.48-2 .57a3.46 3.46 0 001.52-1.9 6.94 6.94 0 01-2.2.84A3.47 3.47 0 0016.2 5c-1.9 0-3.45 1.56-3.45 3.48 0 .27.03.54.08.79A9.86 9.86 0 013 6.6a3.48 3.48 0 001.07 4.64c-.52 0-1.02-.16-1.45-.4v.04c0 1.7 1.2 3.12 2.8 3.44-.48.13-.99.2-1.52.2-.37 0-.73-.03-1.08-.1.73 2.28 2.87 3.94 5.4 3.99A6.98 6.98 0 012 19.54a9.84 9.84 0 005.33 1.56c6.4 0 9.9-5.37 9.9-10.03v-.46A6.9 6.9 0 0022 5.92z" fill="#6b4a52"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="small">© 2025 Beauty Shop. All rights reserved.</div>
+      <div class="small">Terms • Privacy • Cookies</div>
+    </div>
+  </footer>
+</body>
+</html>
